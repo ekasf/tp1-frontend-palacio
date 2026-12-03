@@ -1,0 +1,24 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #222;
+}
+h1 {color: #2e7d32;}
+h2 {border-bottom: 2px solid #2e7d32; padding-bottom: .3rem; margin-top: 2rem;}
+.filtros {display: flex; gap: .6rem; margin-bottom: .8rem; flex-wrap: wrap;}
+.filtros input, .filtros select {padding: .4rem;}
+table {width: 100%; border-collapse: collapse;}
+th, td {text-align: left; padding: .45rem .6rem; border-bottom: 1px solid #ddd;}
+th {background: #f1f8f1;}
+form {display: grid; gap: .4rem; max-width: 420px;}
+label {font-weight: 600; margin-top: .5rem;}
+input, select {padding: .4rem;}
+button {
+  margin-top: .8rem; padding: .5rem 1.2rem; background: #2e7d32;
+  color: #fff; border: 0; border-radius: 4px; cursor: pointer;
+}
+.mensaje {min-height: 1.2rem; font-weight: 600;}
+.mensaje.error {color: #c62828;}
+.mensaje.ok {color: #2e7d32;}
